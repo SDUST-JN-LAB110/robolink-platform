@@ -1,0 +1,68 @@
+* { box-sizing: border-box; }
+html, body, #app { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #f5f7fa; color: rgba(0,0,0,.88); }
+:root {
+  --dashboard-card-shadow:
+    0 0 0 1px rgba(22, 119, 255, .07),
+    0 0 10px rgba(22, 119, 255, .08),
+    0 6px 16px rgba(16, 24, 40, .045);
+}
+.page-fill { height: 100vh; overflow: hidden; }
+.soft-card {
+  border-radius: 10px;
+  box-shadow: var(--dashboard-card-shadow);
+}
+.toolbar { display: flex; align-items: center; gap: 8px; padding-bottom: 12px; }
+.table-shell {
+  height: calc(100vh - 166px);
+  min-height: 360px;
+  overflow: hidden;
+  background: rgba(255,255,255,.88);
+  border: 1px solid #e8eef7;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: var(--dashboard-card-shadow);
+}
+.muted { color: rgba(0,0,0,.65); }
+.full-video { width: 100%; height: 100%; background: #111827; border-radius: 8px; object-fit: contain; }
+.ant-card-body { min-width: 0; }
+.admin-page { height: 100%; overflow: hidden; }
+.admin-page .toolbar {
+  height: 50px;
+  padding: 0 2px 12px;
+}
+.admin-page .ant-btn {
+  border-radius: 7px;
+  font-weight: 600;
+}
+.admin-page .ant-btn-primary {
+  box-shadow: 0 8px 16px rgba(22,119,255,.16);
+}
+.admin-page .ant-table {
+  color: #1f2937;
+  background: transparent;
+}
+.admin-page .ant-table-wrapper,
+.admin-page .ant-spin-nested-loading,
+.admin-page .ant-spin-container {
+  height: 100%;
+}
+.admin-page .ant-table-container {
+  overflow: hidden;
+  border-radius: 8px;
+}
+.admin-page .ant-table-thead > tr > th {
+  color: #344054;
+  background: linear-gradient(180deg, #f7fbff 0%, #f1f6fc 100%) !important;
+  border-bottom: 1px solid #e8eef7;
+  font-weight: 700;
+}
+.admin-page .ant-table-tbody > tr > td {
+  border-bottom: 1px solid #edf2f7;
+}
+.admin-page .ant-table-tbody > tr:hover > td {
+  background: #f7fbff !important;
+}
+.admin-page .ant-pagination {
+  margin: 14px 0 0 !important;
+}
